@@ -37,7 +37,7 @@ The hopper feeds a chute. A motor-driven arm opens and closes a gate at the chut
 <img width="3750" height="2800" alt="image" src="https://github.com/user-attachments/assets/7dff6e8f-39b2-40aa-9c14-c58febfcccd2" /> 
 
 ## PCB
-![PCB 3D view](images/pcb-top.png)
+![PCB 3D view](images/V-feed scale.png)
 
 
 
