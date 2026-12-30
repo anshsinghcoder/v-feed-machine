@@ -26,12 +26,10 @@ IF U WANT AMOUNTS IN DOLLARS PLEASE REFER TO BOM.CSV
 | Component | Qty | Est. Price | Link / Source |
 
 
+## wiring diagram
 
-<img width="626" height="485" alt="Screenshot 2026-09-20 234741" src="https://github.com/user-attachments/assets/a639a58a-78a5-470c-8494-fa35c04d0c86" />
+<img = <img width="4096" height="2896" alt="image" src="https://github.com/user-attachments/assets/7dff6e8f-39b2-40aa-9c14-c58febfcccd2" /> >
 
 
-
-
-* **Total Estimated Build Cost:** **~₹23,500 (approx. $235 USD)**
 
 
