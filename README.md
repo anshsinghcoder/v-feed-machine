@@ -6,31 +6,38 @@ Overview:
 - features custom made load cell but feel free to change that depending upon the size and scale u want this machine to be of it is in optimal and desktop size as default.
 - uses a oled screen , 2 buttons , a motor driven gate , arduino microcontroller and pcb .
 
-
-assembled 3d models :- 
-[]
-[]
-[]
-[]
-[]
-[]
-[]
+## How it works
+The hopper feeds a chute. A motor-driven arm opens and closes a gate at the chute mouth. A load cell under the bowl measures the weight. The gate stays open for most of the fill, then pulses in short bursts to reach the target
 
 
-
-Here is the complete Bill of Materials (BOM) to build your own.
-IF U WANT AMOUNTS IN DOLLARS PLEASE REFER TO BOM.CSV 
-
-
-
-| Component | Qty | Est. Price | Link / Source |
+## Bill of Materials
+ 
+| Part | Qty | Est. unit (USD) | Est. total (USD) |
+|---|---|---|---|
+| ESP32-C3-DevKitM-1 | 1 | $6.00 | $6.00 |
+| HX711 module | 1 | $1.50 | $1.50 |
+| Load cell 1 kg | 1 | $4.00 | $4.00 |
+| 1.3in I2C OLED 4-pin | 1 | $3.50 | $3.50 |
+| Servo MG90S (gate) | 1 | $3.00 | $3.00 |
+| Buck converter 2 A or more | 1 | $2.00 | $2.00 |
+| 12 V 2 A adapter | 1 | $6.00 | $6.00 |
+| DC barrel jack | 1 | $0.50 | $0.50 |
+| Push button | 1 | $0.20 | $0.20 |
+| Pin headers, terminals, wire | 1 | $3.00 | $3.00 |
+| 470 uF capacitor | 1 | $0.20 | $0.20 |
+| Custom PCB (5 pcs) | 1 | $8.00 | $8.00 |
+| PETG filament | 1 | $15.00 | $15.00 |
+| Screws and inserts | 1 | $3.00 | $3.00 |
+| Shipping | 1 | $10.00 | $10.00 |
+| **TOTAL** | | | **$65.90** |
 
 
 ## wiring diagram
 
 <img width="3750" height="2800" alt="image" src="https://github.com/user-attachments/assets/7dff6e8f-39b2-40aa-9c14-c58febfcccd2" /> 
 
-
+## PCB
+![PCB 3D view](images/pcb-top.png)
 
 
 
