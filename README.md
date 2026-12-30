@@ -12,24 +12,24 @@ The hopper feeds a chute. A motor-driven arm opens and closes a gate at the chut
 
 ## Bill of Materials
  
-| Part | Qty | Est. unit (USD) | Est. total (USD) |
-|---|---|---|---|
-| ESP32-C3-DevKitM-1 | 1 | $6.00 | $6.00 |
-| HX711 module | 1 | $1.50 | $1.50 |
-| Load cell 1 kg | 1 | $4.00 | $4.00 |
-| 1.3in I2C OLED 4-pin | 1 | $3.50 | $3.50 |
-| Servo MG90S (gate) | 1 | $3.00 | $3.00 |
-| Buck converter 2 A or more | 1 | $2.00 | $2.00 |
-| 12 V 2 A adapter | 1 | $6.00 | $6.00 |
-| DC barrel jack | 1 | $0.50 | $0.50 |
-| Push button | 1 | $0.20 | $0.20 |
-| Pin headers, terminals, wire | 1 | $3.00 | $3.00 |
-| 470 uF capacitor | 1 | $0.20 | $0.20 |
-| Custom PCB (5 pcs) | 1 | $8.00 | $8.00 |
-| PETG filament | 1 | $15.00 | $15.00 |
-| Screws and inserts | 1 | $3.00 | $3.00 |
+| Part | Qty | Est. (INR) | Est. total (USD) | Link | 
+|---|---|---|---|---|
+| ESP32-C3-DevKitM-1 | 1 | ₹981.00| $6.00 |https://robu.in/product/espressif-esp32-c3/
+| HX711 module | 1 |₹109.00 | $1.50 |https://robu.in/product/7semi-hx711-load-cell-amplifier-24bit-adc-for-weigh-scales/
+| Load cell 4 kg | 1 | rs.250 | $4.00 |https://www.amazon.in/20kg-load-cell/s?k=20kg+load+cell
+| 1.3in I2C OLED 4-pin | 1 | ₹406.00 | $3.50 |https://robu.in/product/1-3-inch-i2c-iic-oled-4-pin-lcd-module-4pin-with-vcc-gnd-blue/
+| Servo MG90S (gate) | 1 | ₹260.00 | $3.00 |https://robu.in/product/mg90s-9g-servo-metal-gear/
+| Buck converter 2 A or more | 1 | rs123.00 | $2.00 |https://robu.in/product/lm2596-buck-step-power-converter-module-dc-4-040-1-3-37v-led-voltmeter/
+| 12 V 2 A adapter | 1 |₹497  | $6.00 |https://www.amazon.in/12v-2a-adapter/s?k=12v+-2a+adapter
+| DC barrel jack | 1 |  ₹109.00 | $0.50 |https://robu.in/product-category/dc-jacks/
+| Push button | 1 | Rs.23.| $0.20 |https://robu.in/product-category/push-button-switches/
+| Pin headers, terminals, wire | 1 | 300 | $3.00 |
+| 470 uF capacitor | 1 | ₹3.80 | $0.20 |https://robu.in/product/470uf-25v-electrolytic-capacitor-pack-of-3/
+| Custom PCB (5 pcs) | 1 | 800 | $8.00 |
+| PETG filament | 1 | 1500 | $15.00 |
+| Screws and inserts |1 pack| 300 | $3.00 |
 | Shipping | 1 | $10.00 | $10.00 |
-| **TOTAL** | | | **$65.90** |
+| **TOTAL** | |₹5,661.80 | **$70.39** |
 
 
 ## wiring diagram
