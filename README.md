@@ -28,7 +28,8 @@ IF U WANT AMOUNTS IN DOLLARS PLEASE REFER TO BOM.CSV
 
 ## wiring diagram
 
-<img = <img width="4096" height="2896" alt="image" src="https://github.com/user-attachments/assets/7dff6e8f-39b2-40aa-9c14-c58febfcccd2" /> >
+<img width="3750" height="2800" alt="image" src="https://github.com/user-attachments/assets/7dff6e8f-39b2-40aa-9c14-c58febfcccd2" /> 
+
 
 
 
